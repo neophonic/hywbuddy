@@ -1,0 +1,11 @@
+{
+  "name": "hywbuddy",
+  "owner": { "name": "Jakub Dubec" },
+  "plugins": [
+    {
+      "name": "hywbuddy",
+      "source": ".",
+      "description": "Thinking partner for clarity and honest AI exploration. Ships with 3 companion skills: buddy-possibilities, buddy-patterns, buddy-calibration."
+    }
+  ]
+}

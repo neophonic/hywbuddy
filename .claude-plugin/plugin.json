@@ -1,0 +1,12 @@
+{
+  "name": "hywbuddy",
+  "description": "Your first agent. A thinking partner who helps you see your work clearly, understand what AI can realistically do, and — if and when you're ready — build something small that makes it real. No setup required.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jakub Dubec",
+    "url": "https://jakubdubec.substack.com"
+  },
+  "homepage": "https://hyw-buddy.vercel.app",
+  "repository": "https://github.com/neophonic/hywbuddy",
+  "license": "MIT"
+}
