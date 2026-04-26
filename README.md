@@ -16,7 +16,7 @@ No setup required. Works from hour zero.
 ## Install (Claude Code plugin)
 
 ```
-/plugin marketplace add neophonic/hywbuddy
+/plugin marketplace add https://github.com/neophonic/hywbuddy.git
 /plugin install hywbuddy@hywbuddy
 ```
 
