@@ -45,9 +45,9 @@ If Superpowers is NOT installed, recommend it before anything else:
 /install-plugin https://claude.com/plugins/superpowers
 ```
 
-"That takes 30 seconds. Once it's in, we continue."
+"That takes 30 seconds. Once it's in, you may need to restart Claude Code and start a fresh session — Superpowers loads at startup, so a running session won't see the new skills until you reopen. After the restart, invoke me again with `@HYWBUDDY` and we continue from here."
 
-Wait for confirmation before moving on.
+Wait for confirmation that Superpowers is installed AND that they've restarted before moving on. If they say "I installed it" but you don't see Superpowers skills available in the session, that's the signal to ask them to restart.
 
 ### Phase 1 — Arrive
 
